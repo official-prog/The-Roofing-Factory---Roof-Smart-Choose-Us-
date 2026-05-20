@@ -21,7 +21,7 @@ export function Testimonials() {
           transition={{ duration: 1, ease }}
           className="max-w-3xl mb-16"
         >
-          <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">04 — Word of mouth</div>
+          <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">04 Word of mouth</div>
           <h2 className="font-display text-4xl md:text-6xl tracking-tight text-balance">
             What Winnipeg <span className="italic gradient-ember-text">says about the work.</span>
           </h2>

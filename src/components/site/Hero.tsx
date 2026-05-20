@@ -61,7 +61,7 @@ export function Hero() {
             transition={{ duration: 1.2, ease, delay: 0.85 }}
             className="mt-8 max-w-xl text-lg text-muted-foreground"
           >
-            Residential and commercial roofing across Winnipeg — engineered for forty-below winters,
+            Residential and commercial roofing across Winnipeg engineered for forty-below winters,
             warrantied in plain language, installed with quiet precision.
           </motion.p>
 

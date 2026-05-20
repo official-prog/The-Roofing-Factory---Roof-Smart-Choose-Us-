@@ -14,12 +14,12 @@ export function ServiceArea() {
           viewport={{ once: true }}
           transition={{ duration: 1, ease }}
         >
-          <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">06 — Service area</div>
+          <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">06 Service area</div>
           <h2 className="font-display text-4xl md:text-6xl tracking-tight text-balance">
             Based on Speers Rd. <span className="italic gradient-ember-text">Working all of Winnipeg.</span>
           </h2>
           <p className="mt-6 text-muted-foreground text-lg max-w-xl">
-            Our yard sits at 59 Speers Rd, R2J 1M4. Free site assessments anywhere inside the Perimeter — and select rural Manitoba on request.
+            Our yard sits at 59 Speers Rd, R2J 1M4. Free site assessments anywhere inside the Perimeter and select rural Manitoba on request.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-2">

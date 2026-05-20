@@ -30,3 +30,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Lovable metadata
+.lovable/
+
+# Lockfiles not used for this project
+bun.lock

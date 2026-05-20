@@ -9,7 +9,7 @@ const services = [
   { icon: Home, title: "Asphalt Shingle Roofing", body: "Architectural shingles rated for Manitoba wind and ice. Manufacturer-certified installs with transferable warranties." },
   { icon: Building2, title: "Commercial Flat Roofing", body: "TPO, EPDM and modified bitumen systems for retail, industrial and multi-unit properties across Winnipeg." },
   { icon: Snowflake, title: "Ice Dam & Snow Control", body: "Heat cable, ventilation re-design and ice-shield underlayments engineered for prairie winters." },
-  { icon: Wrench, title: "Roof Repair & Restoration", body: "Targeted leak diagnostics, flashing and chimney rework — minimal disruption, documented results." },
+  { icon: Wrench, title: "Roof Repair & Restoration", body: "Targeted leak diagnostics, flashing and chimney rework minimal disruption, documented results." },
   { icon: Droplets, title: "Eavestrough & Gutters", body: "Seamless aluminum and steel troughs with hidden hangers, leaf guard and downspout routing." },
   { icon: ShieldCheck, title: "Inspections & Reports", body: "Pre-purchase and insurance-grade reports with drone imagery and a written remediation plan." },
 ];
@@ -25,7 +25,7 @@ export function Services() {
           transition={{ duration: 1, ease }}
           className="max-w-3xl"
         >
-          <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">02 — Services</div>
+          <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">02 Services</div>
           <h2 className="font-display text-4xl md:text-6xl tracking-tight text-balance">
             Residential precision. <span className="italic gradient-ember-text">Commercial scale.</span>
           </h2>

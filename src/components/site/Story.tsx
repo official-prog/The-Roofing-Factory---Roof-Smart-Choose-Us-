@@ -28,7 +28,7 @@ export function Story() {
             viewport={{ once: true }}
             transition={{ duration: 1, ease }}
           >
-            <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">05 — The story</div>
+            <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">05 The story</div>
             <h2 className="font-display text-4xl md:text-6xl tracking-tight text-balance">
               Twenty-five winters. <span className="italic gradient-ember-text">One standard.</span>
             </h2>
@@ -66,7 +66,7 @@ export function Story() {
           >
             <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Warranty, in plain language</div>
             <p className="mt-4 font-display text-2xl leading-snug">
-              10-year workmanship. Up to 50-year material. One page, no footnotes — signed by the owner.
+              10-year workmanship. Up to 50-year material. One page, no footnotes signed by the owner.
             </p>
           </motion.div>
 

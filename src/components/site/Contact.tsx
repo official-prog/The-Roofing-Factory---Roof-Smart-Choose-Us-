@@ -12,12 +12,12 @@ export function Contact() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_80%,oklch(0.55_0.18_30/0.2),transparent_60%)]" />
       <div className="relative mx-auto max-w-7xl grid lg:grid-cols-[1fr_1.1fr] gap-16">
         <div>
-          <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">07 — Get a quote</div>
+          <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">07 Get a quote</div>
           <h2 className="font-display text-4xl md:text-6xl tracking-tight text-balance">
             Free quote. <span className="italic gradient-ember-text">Usually same week.</span>
           </h2>
           <p className="mt-6 text-muted-foreground text-lg max-w-md">
-            Send a few details — we'll book a site visit, climb the roof, and email a fixed-price quote within 72 hours.
+            Send a few details we'll book a site visit, climb the roof, and email a fixed-price quote within 72 hours.
           </p>
 
           <div className="mt-12 space-y-4">
@@ -78,8 +78,8 @@ export function Contact() {
             <div>
               <label className="block text-xs uppercase tracking-[0.2em] text-muted-foreground mb-2">Project type</label>
               <select className="w-full bg-transparent border-b border-border focus:border-[var(--copper)] outline-none py-3 text-foreground cubic-cinema transition-colors">
-                <option className="bg-card">Residential — full re-roof</option>
-                <option className="bg-card">Residential — repair</option>
+                <option className="bg-card">Residential full re-roof</option>
+                <option className="bg-card">Residential repair</option>
                 <option className="bg-card">Commercial / flat roof</option>
                 <option className="bg-card">Inspection & report</option>
                 <option className="bg-card">Emergency leak</option>
@@ -94,7 +94,7 @@ export function Contact() {
               type="submit"
               className="group w-full inline-flex items-center justify-center gap-3 rounded-full px-7 py-4 bg-[var(--copper)] text-[var(--primary-foreground)] font-medium shadow-[var(--shadow-ember)] hover:scale-[1.01] cubic-cinema transition-all"
             >
-              {sent ? "Thanks — we'll be in touch shortly." : "Request my free quote"}
+              {sent ? "Thanks we'll be in touch shortly." : "Request my free quote"}
               {!sent && <Send className="w-4 h-4 group-hover:translate-x-1 cubic-cinema transition-transform" />}
             </button>
           </div>

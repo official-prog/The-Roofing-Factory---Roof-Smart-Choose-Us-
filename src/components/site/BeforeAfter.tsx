@@ -48,13 +48,13 @@ export function BeforeAfter() {
           className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-16"
         >
           <div className="max-w-2xl">
-            <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">03 — Portfolio</div>
+            <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">03 Portfolio</div>
             <h2 className="font-display text-4xl md:text-6xl tracking-tight text-balance">
               Before. After. <span className="italic gradient-ember-text">Verified.</span>
             </h2>
           </div>
           <p className="text-muted-foreground max-w-md">
-            Drag the seam — every install is documented with drone imagery, manufacturer batch numbers and a written final report.
+            Drag the seam every install is documented with drone imagery, manufacturer batch numbers and a written final report.
           </p>
         </motion.div>
 
@@ -71,7 +71,7 @@ export function BeforeAfter() {
           <motion.img
             style={{ scale: imgScale, x: imgX }}
             src={afterImg}
-            alt="After — newly installed roof"
+            alt="After newly installed roof"
             loading="lazy"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -83,7 +83,7 @@ export function BeforeAfter() {
             <motion.img
               style={{ scale: imgScale, x: imgX }}
               src={beforeImg}
-              alt="Before — aged roof requiring replacement"
+              alt="Before aged roof requiring replacement"
               loading="lazy"
               className="absolute inset-0 w-full h-full object-cover"
             />
