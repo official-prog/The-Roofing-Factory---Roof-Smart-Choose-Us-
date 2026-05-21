@@ -48,13 +48,13 @@ export function BeforeAfter() {
           className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-16"
         >
           <div className="max-w-2xl">
-            <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">03 Portfolio</div>
+            <div className="text-xs uppercase tracking-[0.3em] text-[var(--pink)] mb-4">03 Portfolio</div>
             <h2 className="font-display text-4xl md:text-6xl tracking-tight text-balance">
               Before. After. <span className="italic gradient-ember-text">Verified.</span>
             </h2>
           </div>
           <p className="text-muted-foreground max-w-md">
-            Drag the seam every install is documented with drone imagery, manufacturer batch numbers and a written final report.
+            Drag the seam — every install is documented with drone imagery, manufacturer batch numbers, and a written final report.
           </p>
         </motion.div>
 
@@ -95,7 +95,7 @@ export function BeforeAfter() {
           {/* seam handle */}
           <div
             style={{ left: `${pos}%` }}
-            className="absolute inset-y-0 w-px bg-gradient-to-b from-transparent via-[var(--copper)] to-transparent shadow-[0_0_30px_var(--copper)] -translate-x-1/2 pointer-events-none"
+            className="absolute inset-y-0 w-px bg-gradient-to-b from-transparent via-[var(--pink)] to-transparent shadow-[0_0_30px_var(--pink)] -translate-x-1/2 pointer-events-none"
           >
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 rounded-full gradient-metal border border-foreground/30 flex items-center justify-center shadow-[var(--shadow-cinema)]">
               <div className="flex gap-0.5">
@@ -117,10 +117,10 @@ export function BeforeAfter() {
 
         <div className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-sm">
           {[
-            ["River Heights", "Full tear-off · 32 sq"],
-            ["St. Vital", "Architectural · 28 sq"],
-            ["Transcona", "Flat TPO · 12,000 sf"],
-            ["Charleswood", "Restoration · 19 sq"],
+            ["Winter Park", "Full tear-off · 34 sq"],
+            ["Kissimmee", "Architectural shingle · 28 sq"],
+            ["Sanford", "Flat TPO · 18,000 sf"],
+            ["Apopka", "Storm restoration · 22 sq"],
           ].map(([place, scope]) => (
             <div key={place} className="border-t border-border pt-4">
               <div className="font-display text-xl">{place}</div>

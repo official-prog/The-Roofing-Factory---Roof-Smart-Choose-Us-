@@ -4,17 +4,17 @@ import { Award, ShieldCheck, BadgeCheck, Hammer } from "lucide-react";
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const milestones = [
-  { year: "1998", title: "Founded on Speers Rd", body: "Started as a two-truck residential crew serving north Winnipeg." },
-  { year: "2006", title: "Commercial division", body: "Expanded to TPO and modified bitumen for industrial clients." },
-  { year: "2014", title: "Drone documentation", body: "Every project receives pre- and post-install aerial inspection." },
-  { year: "2023", title: "25 years, 4,200+ roofs", body: "Manufacturer-certified, BBB-accredited, fully insured and WCB covered." },
+  { year: "Founded", title: "Born in Orlando, FL", body: "Started with a passionate crew committed to delivering quality roofing across Central Florida — and never stopped growing." },
+  { year: "Growth", title: "Expanded to commercial roofing", body: "Took on large-scale commercial projects across the Orlando metro, earning a reputation for on-time delivery and zero-leak results." },
+  { year: "Storm Ready", title: "Hurricane damage specialists", body: "After major storm seasons, we built a dedicated rapid-response division for wind and water damage repair with insurance claim support." },
+  { year: "Today", title: "1,000+ roofs across Central Florida", body: "Fully licensed, insured, and Florida Building Code certified. A team of 15+ professionals in our iconic pink trucks — impossible to miss." },
 ];
 
 const badges = [
-  { icon: ShieldCheck, label: "BBB A+" },
-  { icon: Award, label: "GAF Certified" },
-  { icon: BadgeCheck, label: "IKO ShieldPro" },
-  { icon: Hammer, label: "WCB Insured" },
+  { icon: ShieldCheck, label: "Licensed & Insured" },
+  { icon: Award, label: "FL Building Code" },
+  { icon: BadgeCheck, label: "Storm Certified" },
+  { icon: Hammer, label: "5-Star Rated" },
 ];
 
 export function Story() {
@@ -28,12 +28,12 @@ export function Story() {
             viewport={{ once: true }}
             transition={{ duration: 1, ease }}
           >
-            <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-4">05 The story</div>
+            <div className="text-xs uppercase tracking-[0.3em] text-[var(--pink)] mb-4">05 Our Story</div>
             <h2 className="font-display text-4xl md:text-6xl tracking-tight text-balance">
-              Twenty-five winters. <span className="italic gradient-ember-text">One standard.</span>
+              Built on trust. <span className="italic gradient-ember-text">Proven by results.</span>
             </h2>
             <p className="mt-6 text-muted-foreground text-lg max-w-xl">
-              Unger Roofing has been Winnipeg-based since 1998. We don't subcontract installs, we don't pad warranties, and we put the foreman's mobile number on the contract.
+              The Roofing Factory was built on a simple promise — deliver exceptional craftsmanship, stand behind every job, and treat every homeowner's property like our own. Our pink trucks have become a symbol of quality across Central Florida.
             </p>
           </motion.div>
 
@@ -47,8 +47,8 @@ export function Story() {
                 transition={{ duration: 1, ease, delay: i * 0.1 }}
                 className="relative"
               >
-                <span className="absolute -left-[37px] top-2 w-3 h-3 rounded-full bg-[var(--copper)] shadow-[0_0_18px_var(--copper)]" />
-                <div className="text-xs uppercase tracking-[0.3em] text-[var(--copper)]">{m.year}</div>
+                <span className="absolute -left-[37px] top-2 w-3 h-3 rounded-full bg-[var(--pink)] shadow-[0_0_18px_var(--pink)]" />
+                <div className="text-xs uppercase tracking-[0.3em] text-[var(--pink)]">{m.year}</div>
                 <h3 className="font-display text-2xl mt-1">{m.title}</h3>
                 <p className="text-muted-foreground mt-2 max-w-md">{m.body}</p>
               </motion.li>
@@ -64,9 +64,9 @@ export function Story() {
             transition={{ duration: 1.1, ease }}
             className="p-8 rounded-2xl border border-border bg-card metal-border"
           >
-            <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Warranty, in plain language</div>
+            <div className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Our Guarantee</div>
             <p className="mt-4 font-display text-2xl leading-snug">
-              10-year workmanship. Up to 50-year material. One page, no footnotes signed by the owner.
+              Workmanship warranty on every job. Manufacturer material warranties up to 50 years. No fine print — just a straight deal signed by the owner.
             </p>
           </motion.div>
 
@@ -83,8 +83,11 @@ export function Story() {
                 className="p-6 rounded-2xl border border-border bg-card flex flex-col items-center gap-3 text-center"
                 style={{ animationDuration: `${4 + i}s` }}
               >
-                <div className="w-12 h-12 rounded-xl gradient-metal flex items-center justify-center shadow-[var(--shadow-cinema)]">
-                  <b.icon className="w-5 h-5 text-background" />
+                <div
+                  className="w-12 h-12 rounded-xl flex items-center justify-center shadow-[var(--shadow-cinema)]"
+                  style={{ background: "var(--gradient-brand)" }}
+                >
+                  <b.icon className="w-5 h-5 text-white" />
                 </div>
                 <div className="text-sm font-medium">{b.label}</div>
               </motion.div>

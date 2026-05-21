@@ -18,7 +18,7 @@ export function Hero() {
       <motion.div style={{ y, scale }} className="absolute inset-0 will-change-transform">
         <img
           src={heroRoof}
-          alt="Cinematic aerial view of a freshly installed shingle roof at sunset by Unger Roofing Winnipeg"
+          alt="Professional roof installation by The Roofing Factory in Orlando, Florida"
           className="w-full h-full object-cover"
           fetchPriority="high"
           width={1920}
@@ -26,9 +26,9 @@ export function Hero() {
         />
       </motion.div>
 
-      {/* atmospheric layers */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_30%,oklch(0.7_0.18_45/0.35),transparent_60%)]" />
-      <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/10 to-background" />
+      {/* pink atmospheric overlay */}
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_30%,oklch(0.62_0.27_340/0.3),transparent_60%)]" />
+      <div className="absolute inset-0 bg-gradient-to-b from-background/50 via-background/20 to-background" />
       <div className="absolute inset-0 grain" />
 
       <motion.div
@@ -40,10 +40,10 @@ export function Hero() {
             initial={{ opacity: 0, y: 30, filter: "blur(12px)" }}
             animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
             transition={{ duration: 1.4, ease, delay: 0.4 }}
-            className="flex items-center gap-3 text-xs uppercase tracking-[0.3em] text-[var(--copper)] mb-6"
+            className="flex items-center gap-3 text-xs uppercase tracking-[0.3em] text-[var(--pink)] mb-6"
           >
-            <span className="w-8 h-px bg-[var(--copper)]" />
-            Winnipeg · Established Craftsmanship
+            <span className="w-8 h-px bg-[var(--pink)]" />
+            Orlando, FL · Roof Smart, Choose Us
           </motion.div>
 
           <motion.h1
@@ -52,7 +52,7 @@ export function Hero() {
             transition={{ duration: 1.6, ease, delay: 0.55 }}
             className="font-display text-5xl sm:text-7xl md:text-8xl lg:text-[9rem] leading-[0.95] tracking-tight text-balance max-w-5xl"
           >
-            Roofs built to <span className="italic gradient-ember-text">outlast</span> the prairie sky.
+            Orlando's <span className="italic gradient-ember-text">Most Trusted</span> Roofing Team.
           </motion.h1>
 
           <motion.p
@@ -61,8 +61,8 @@ export function Hero() {
             transition={{ duration: 1.2, ease, delay: 0.85 }}
             className="mt-8 max-w-xl text-lg text-muted-foreground"
           >
-            Residential and commercial roofing across Winnipeg engineered for forty-below winters,
-            warrantied in plain language, installed with quiet precision.
+            Residential and commercial roofing across Central Florida — hurricane-grade installations,
+            storm damage specialists, and insurance claim experts. Licensed, insured, and built on referrals.
           </motion.p>
 
           <motion.div
@@ -74,16 +74,16 @@ export function Hero() {
           >
             <a
               href="#contact"
-              className="group inline-flex items-center gap-3 rounded-full px-7 py-4 bg-[var(--copper)] text-[var(--primary-foreground)] font-medium shadow-[var(--shadow-ember)] hover:scale-[1.02] hover:shadow-[0_30px_80px_-15px_var(--copper)] cubic-cinema transition-all"
+              className="group inline-flex items-center gap-3 rounded-full px-7 py-4 bg-[var(--pink)] text-white font-medium shadow-[var(--shadow-pink)] hover:scale-[1.02] hover:shadow-[0_30px_80px_-15px_var(--pink)] cubic-cinema transition-all"
             >
-              Request a Free Quote
+              Get a Free Roof Inspection
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 cubic-cinema transition-transform" />
             </a>
             <a
-              href="tel:2042330002"
-              className="inline-flex items-center gap-3 rounded-full px-7 py-4 border border-border/80 hover:border-[var(--copper)] cubic-cinema transition-colors"
+              href="tel:4079234523"
+              className="inline-flex items-center gap-3 rounded-full px-7 py-4 border border-border/80 hover:border-[var(--pink)] cubic-cinema transition-colors"
             >
-              <Phone className="w-4 h-4 text-[var(--copper)]" /> 204-233-0002
+              <Phone className="w-4 h-4 text-[var(--pink)]" /> 407-923-4523
             </a>
           </motion.div>
 
@@ -94,25 +94,24 @@ export function Hero() {
             className="mt-14 grid grid-cols-2 md:grid-cols-3 gap-6 text-sm text-muted-foreground max-w-3xl"
           >
             <div className="flex items-center gap-3">
-              <Mail className="w-4 h-4 text-[var(--copper)]" />
-              <a href="mailto:info@ungerroofing.ca" className="hover:text-foreground cubic-cinema transition-colors">info@ungerroofing.ca</a>
+              <Mail className="w-4 h-4 text-[var(--pink)]" />
+              <a href="mailto:gggh1010@hotmail.com" className="hover:text-foreground cubic-cinema transition-colors">gggh1010@hotmail.com</a>
             </div>
             <div className="flex items-center gap-3">
-              <Clock className="w-4 h-4 text-[var(--copper)]" />
-              <span>Mon–Fri · 7:00 – 17:00</span>
+              <Clock className="w-4 h-4 text-[var(--pink)]" />
+              <span>Mon–Sat · 7:00 – 18:00</span>
             </div>
             <div className="flex items-center gap-3">
               <span className="relative flex w-2 h-2">
-                <span className="absolute inline-flex w-full h-full rounded-full bg-[var(--accent)] opacity-75 animate-ping" />
-                <span className="relative inline-flex w-2 h-2 rounded-full bg-[var(--accent)]" />
+                <span className="absolute inline-flex w-full h-full rounded-full bg-[var(--pink)] opacity-75 animate-ping" />
+                <span className="relative inline-flex w-2 h-2 rounded-full bg-[var(--pink)]" />
               </span>
-              24/7 emergency response
+              24/7 storm emergency response
             </div>
           </motion.div>
         </div>
       </motion.div>
 
-      {/* scroll cue */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
